@@ -1,3 +1,8 @@
+1. tooling!!
+    1. move all affix data to config
+    2. hmap arg to hook & store all affix data in there
+        1. affix data in affixes.json config file?
+    3. hook knows affix id?
 1. add docs where missing
 2. unit tests
     1. figure out what even *can* get unit tested
